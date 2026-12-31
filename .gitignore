@@ -84,3 +84,9 @@ UserSettings/
 # If the source bank files are kept outside of the StreamingAssets folder then these can be ignored.
 # Log files can be ignored.
 fmod_editor.log
+
+# Local / IDE / Build artifacts
+.utmp/
+.cursor/
+.windsurf/
+*.code-workspace
